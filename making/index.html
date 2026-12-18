@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Things I make · Director of Special Projects</title>
+  <meta name="description" content="Lanterns, woodworking, felting and blacksmithing by Kate Gage.">
+  <meta property="og:title" content="Things Kate makes">
+  <meta property="og:description" content="Lanterns, woodworking, felting and blacksmithing.">
+  <meta property="og:url" content="https://directorofspecialprojects.com/making/">
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>✶</text></svg>">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;600;700&family=Shantell+Sans:ital,wght,BNCE,INFM@0,300..700,-100..100,0..100;1,300..700,-100..100,0..100&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="/css/site.css">
+</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <filter id="wobble"><feTurbulence type="fractalNoise" baseFrequency="0.03" numOctaves="2" seed="4"/><feDisplacementMap in="SourceGraphic" scale="3.5"/></filter>
+  </svg>
+
+  <header class="site-header wrap">
+    <a class="logo" href="/">Kate Gage<small>director of special projects</small></a>
+    <nav>
+      <a href="/#work">work</a>
+      <a href="/#side-projects">side projects</a>
+      <a href="/#writing">writing</a>
+      <a href="/making/" aria-current="page">making</a>
+      <a href="/#brain">brain</a>
+    </nav>
+  </header>
+
+  <main class="wrap">
+    <section class="section" style="padding-top:60px">
+      <div class="section-head">
+        <svg class="doodle big c-red"><use href="/img/doodles.svg#lantern"/></svg>
+        <div>
+          <h2>things I make</h2>
+          <!-- EDIT -->
+          <p>the stuff I do with my hands when I'm not at a keyboard</p>
+        </div>
+      </div>
+
+      <div class="chips" role="group" aria-label="Show">
+        <button class="chip" data-filter="all" aria-pressed="true">everything</button>
+        <button class="chip" data-filter="lanterns" aria-pressed="false">lanterns</button>
+        <button class="chip" data-filter="woodworking" aria-pressed="false">woodworking</button>
+        <button class="chip" data-filter="felting" aria-pressed="false">felting</button>
+        <button class="chip" data-filter="blacksmithing" aria-pressed="false">blacksmithing</button>
+      </div>
+
+      <!--
+        HOW TO ADD A PHOTO
+        1. Put the photo in /making/photos/ (e.g. making/photos/moon-lantern.jpg).
+           Keep it under ~500 KB: export at about 1200px wide.
+        2. Copy one <figure> below and change:
+             data-cat   one of: lanterns, woodworking, felting, blacksmithing
+             src / alt  the photo and a short description of what's in it
+             figcaption what it is, and a note underneath in <small>
+        3. Delete the placeholder figures once you have real ones.
+      -->
+      <div class="gallery">
+        <!-- example with a real photo:
+        <figure class="polaroid" data-cat="lanterns">
+          <div class="photo"><img src="/making/photos/moon-lantern.jpg" alt="A round paper lantern glowing on a porch" loading="lazy"></div>
+          <figcaption>moon lantern<small>paper + willow, 2025</small></figcaption>
+        </figure>
+        -->
+        <figure class="polaroid tape" data-cat="lanterns">
+          <div class="photo"><svg class="doodle c-red"><use href="/img/doodles.svg#lantern"/></svg></div>
+          <figcaption>a lantern<small>what it's made of, when</small></figcaption>
+        </figure>
+        <figure class="polaroid" data-cat="woodworking">
+          <div class="photo"><svg class="doodle c-ochre"><use href="/img/doodles.svg#saw"/></svg></div>
+          <figcaption>something wooden<small>what it's made of, when</small></figcaption>
+        </figure>
+        <figure class="polaroid tape" data-cat="felting">
+          <div class="photo"><svg class="doodle c-plum"><use href="/img/doodles.svg#felt"/></svg></div>
+          <figcaption>something felted<small>what it's made of, when</small></figcaption>
+        </figure>
+        <figure class="polaroid" data-cat="blacksmithing">
+          <div class="photo"><svg class="doodle c-blue"><use href="/img/doodles.svg#hammer"/></svg></div>
+          <figcaption>something forged<small>what it's made of, when</small></figcaption>
+        </figure>
+        <figure class="polaroid" data-cat="lanterns">
+          <div class="photo"><svg class="doodle c-red"><use href="/img/doodles.svg#lantern"/></svg></div>
+          <figcaption>another lantern<small>what it's made of, when</small></figcaption>
+        </figure>
+        <figure class="polaroid tape" data-cat="woodworking">
+          <div class="photo"><svg class="doodle c-ochre"><use href="/img/doodles.svg#saw"/></svg></div>
+          <figcaption>another wooden thing<small>what it's made of, when</small></figcaption>
+        </figure>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer wrap">
+    <p class="hand"><a href="/">← back to the front page</a></p>
+    <ul>
+      <li><a href="https://github.com/kategage">GitHub</a></li>
+    </ul>
+  </footer>
+
+  <script>
+    // Filter the gallery by craft. Also works from links like /making/#felting.
+    const chips = document.querySelectorAll('.chip');
+    const items = document.querySelectorAll('.gallery figure');
+    function show(cat) {
+      if (![...chips].some(c => c.dataset.filter === cat)) cat = 'all';
+      chips.forEach(c => c.setAttribute('aria-pressed', c.dataset.filter === cat));
+      items.forEach(f => f.hidden = cat !== 'all' && f.dataset.cat !== cat);
+    }
+    chips.forEach(c => c.addEventListener('click', () => {
+      const cat = c.dataset.filter;
+      history.replaceState(null, '', cat === 'all' ? location.pathname : '#' + cat);
+      show(cat);
+    }));
+    show(location.hash.slice(1) || 'all');
+  </script>
+</body>
+</html>

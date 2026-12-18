@@ -1,0 +1,101 @@
+<svg xmlns="http://www.w3.org/2000/svg">
+  <!--
+    Placeholder doodles. Each <symbol> is drawn on a 64x64 grid with round strokes.
+    Swap any of these for a scan of your own drawing: put the file in /img and
+    replace the <svg><use></svg> in the page with an <img>.
+  -->
+  <defs>
+    <style>
+      symbol * { fill: none; stroke: currentColor; stroke-width: 2.6; stroke-linecap: round; stroke-linejoin: round; }
+    </style>
+  </defs>
+
+  <symbol id="lantern" viewBox="0 0 64 64">
+    <path d="M32 3c-3 0-4.5 2-4.5 4.2S29 11 32 11s4.4-1.6 4.4-3.8S35 3 32 3z"/>
+    <path d="M24.5 14.5h15.2l3.4 6.2H21z"/>
+    <path d="M21.4 21c-4.6 8.4-4.4 21.6.3 29.6h21c4.4-8.2 4.6-21.2-.2-29.8"/>
+    <path d="M28.2 21.6c-2.2 9-2 19.8.2 28.6M36 21.4c2.3 9.2 2 20-.1 28.9"/>
+    <path d="M22.6 54.2h19.2l-2.1 5H24.6z"/>
+    <path d="M11 30.5l-4.6-2.2M10.2 38.4H5M53 30l4.8-2.4M53.6 38.2h5.2"/>
+  </symbol>
+
+  <symbol id="hammer" viewBox="0 0 64 64">
+    <path d="M13.5 15.8l12.2-8.4 8 11.8-12 8.2z"/>
+    <path d="M28.4 22.6l21 27.2c1.7 2.3 5 .2 3.6-2.1L31.5 18.4"/>
+    <path d="M6 57.5h32M12.2 57.4l3.6-7.8h17.4c6.1 0 10.4-2.4 12.4-6.2H19.4c-3.8 0-6.6 2.4-10.2 2.4"/>
+    <path d="M42 8.5l3-4.4M46.5 13l5-2M40 3.5l.4-1"/>
+  </symbol>
+
+  <symbol id="felt" viewBox="0 0 64 64">
+    <path d="M28 18.2c10.4-.3 18.4 7.8 18.1 18.1-.2 10-8.4 17.8-18.4 17.6C17.4 53.7 9.6 45.6 10 35.6c.3-9.6 8.3-17.2 18-17.4z"/>
+    <path d="M13.4 30.6c8.2-4.6 18.4-2.6 26.4 6.2M15.6 44.4c8.4-6.4 18.4-6.2 25.2.4M23.6 19.8c4.6 6.2 6.6 15 3.8 32.6"/>
+    <path d="M41.5 22.2L58.8 5"/>
+    <path d="M52.4 11.6l-1.8-.6M55.6 8.4l-1.8-.6"/>
+  </symbol>
+
+  <symbol id="saw" viewBox="0 0 64 64">
+    <path d="M5.8 41.4L44 18.6l6.4 10.2L12.4 51.2z"/>
+    <path d="M12.4 51.2l1.6-4 2.6 1.8.9-4 2.7 1.7.9-4.1 2.7 1.7.9-4 2.7 1.7 1-4.1 2.6 1.7 1-4 2.7 1.7 1-4.1 2.6 1.7 1-4 2.7 1.7"/>
+    <path d="M44 18.6c4.2-6.4 12-8.2 15.8-2.4 2.4 4.2-1.6 10.4-9.4 12.6z"/>
+    <path d="M51.4 17.6c1.2-1.4 3.4-1 3.6.8.2 1.6-2 2.8-3.4 1.8"/>
+  </symbol>
+
+  <symbol id="brain" viewBox="0 0 64 64">
+    <path d="M31.6 12.4c-4.2-4.4-12.2-3-14 2.8-6.2.2-9.4 6.2-6.4 11.2-4.2 4.2-2 11 4 12.2.2 6.4 7.4 9.4 12.4 6 1.6 2.8 4 3.8 4 3.8"/>
+    <path d="M32.4 12.4c4.2-4.4 12.2-3 14 2.8 6.2.2 9.4 6.2 6.4 11.2 4.2 4.2 2 11-4 12.2-.2 6.4-7.4 9.4-12.4 6-1.6 2.8-4 3.8-4 3.8"/>
+    <path d="M32 12.6v36M21 24c3 .4 5 2.6 5 5.4M43 24.4c-3 .2-5.2 2.4-5.2 5.2M19.6 36.6c2.6-1.6 5.6-1 7 1.2M44.6 36.4c-2.4-1.4-5.4-1-7 1.4"/>
+    <path d="M32 52v6M26 58.2h12"/>
+  </symbol>
+
+  <symbol id="pencil" viewBox="0 0 64 64">
+    <path d="M9.6 54.4l4.2-14.2L43.6 10.4l10 10-29.8 29.8z"/>
+    <path d="M13.8 40.2l10 10M37.8 16.2l10 10M9.6 54.4l5-1.4-3.6-3.6z"/>
+  </symbol>
+
+  <symbol id="compass" viewBox="0 0 64 64">
+    <path d="M32 7.4c13.8-.2 24.8 10.8 24.6 24.6-.2 13.4-11.2 24.4-24.8 24.4C18.4 56.2 7.6 45.4 7.6 31.8 7.8 18.4 18.6 7.6 32 7.4z"/>
+    <path d="M40.6 23.2l-5.4 12.2-11.8 5.4 5.4-12.2z"/>
+    <path d="M32 11.6v3.6M32 49v3.4M11.8 32h3.4M48.8 32h3.6"/>
+  </symbol>
+
+  <symbol id="ballot" viewBox="0 0 64 64">
+    <path d="M8.6 30.4h46.8l-.6 26.2H9.4z"/>
+    <path d="M22.6 30.2h18.8"/>
+    <path d="M24.6 34.6V8.4l16-.6.4 26.6"/>
+    <path d="M28.4 20.4l4 4.4 6.4-9.6"/>
+    <path d="M18 44h28"/>
+  </symbol>
+
+  <symbol id="stack" viewBox="0 0 64 64">
+    <path d="M32 8.4l22.4 10.2L32 29 9.6 18.8z"/>
+    <path d="M9.8 29.6L32 40l22.2-10.4"/>
+    <path d="M9.6 40.4L32 50.8l22.4-10.6"/>
+    <path d="M9.6 18.8v21.6M54.4 18.6v21.6"/>
+  </symbol>
+
+  <symbol id="arrow" viewBox="0 0 120 60">
+    <path d="M6 12c18 26 50 38 92 30"/>
+    <path d="M86 32.4l13 9.6-12.4 9.2"/>
+  </symbol>
+
+  <symbol id="arrow-down" viewBox="0 0 60 90">
+    <path d="M30 6c-14 18 14 34 0 52-4 6-2 14 0 22"/>
+    <path d="M20 70l10 12 10-12"/>
+  </symbol>
+
+  <symbol id="sparkle" viewBox="0 0 64 64">
+    <path d="M32 6c1.4 14 4.6 18.6 26 26-21.4 7.4-24.6 12-26 26-1.4-14-4.6-18.6-26-26 21.4-7.4 24.6-12 26-26z"/>
+  </symbol>
+
+  <symbol id="heart" viewBox="0 0 64 64">
+    <path d="M32 54C14 41 6 31.4 7.4 21.6 8.8 12.8 19.4 8.6 26.2 14.4c2.6 2.2 4.4 4.6 5.8 7.4 1.4-2.8 3.2-5.2 5.8-7.4 6.8-5.8 17.4-1.6 18.8 7.2C58 31.4 50 41 32 54z"/>
+  </symbol>
+
+  <symbol id="underline" viewBox="0 0 300 24" preserveAspectRatio="none">
+    <path d="M4 14c50-7 120-10 200-6 30 1.6 60 3.8 92 2.2M24 20c60-4 140-5 230-1"/>
+  </symbol>
+
+  <symbol id="circle-scribble" viewBox="0 0 200 80" preserveAspectRatio="none">
+    <path d="M150 10C110 0 40 2 14 22-8 40 30 72 100 74c60 2 96-16 94-38S150 4 96 8"/>
+  </symbol>
+</svg>
