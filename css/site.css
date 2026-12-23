@@ -261,7 +261,7 @@ a.card:hover { transform: rotate(0) translateY(-4px); color: inherit; }
 
 .cards {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(min(340px, 100%), 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(290px, 100%), 1fr));
   gap: 34px 28px;
 }
 .cards > :nth-child(3n+1) { --tilt: -1.2deg; }
@@ -367,13 +367,16 @@ a.card:hover { transform: rotate(0) translateY(-4px); color: inherit; }
 
 .gallery {
   display: grid;
-  grid-template-columns: repeat(auto-fill, minmax(230px, 1fr));
+  grid-template-columns: repeat(auto-fill, minmax(min(270px, 100%), 1fr));
+  align-items: start;
   gap: 40px 30px;
 }
 .gallery .polaroid:nth-child(4n+1) { --tilt: -2.5deg; }
 .gallery .polaroid:nth-child(4n+2) { --tilt: 1.5deg; }
 .gallery .polaroid:nth-child(4n+3) { --tilt: -1deg; }
 .gallery .polaroid:nth-child(4n)   { --tilt: 2.5deg; }
+.gallery .photo { aspect-ratio: auto; }
+.gallery .photo img { height: auto; }
 .gallery .polaroid[hidden] { display: none; }
 .gallery figcaption small { display: block; font-family: var(--body); font-size: 14px; color: var(--ink-soft); margin-top: 4px; }
 

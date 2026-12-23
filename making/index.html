@@ -20,7 +20,7 @@
   </svg>
 
   <header class="site-header wrap">
-    <a class="logo" href="/">Kate Gage<small>director of special projects</small></a>
+    <a class="logo" href="/">Kate Gage<small>self-appointed director of special projects</small></a>
     <nav>
       <a href="/#projects">projects</a>
       <a href="/#writing">writing</a>
@@ -41,6 +41,7 @@
         <button class="chip" data-filter="woodworking" aria-pressed="false">woodworking</button>
         <button class="chip" data-filter="felting" aria-pressed="false">felting</button>
         <button class="chip" data-filter="blacksmithing" aria-pressed="false">blacksmithing</button>
+        <button class="chip" data-filter="papercuts" aria-pressed="false">papercuts</button>
       </div>
 
       <!--
@@ -48,18 +49,35 @@
         1. Put the photo in /making/photos/ (e.g. making/photos/moon-lantern.jpg).
            Keep it under ~500 KB: export at about 1200px wide.
         2. Copy one <figure> below and change:
-             data-cat   one of: lanterns, woodworking, felting, blacksmithing
+             data-cat   one of: lanterns, woodworking, felting, blacksmithing, papercuts
              src / alt  the photo and a short description of what's in it
              figcaption what it is, and a note underneath in <small>
-        3. Delete the placeholder figures once you have real ones.
       -->
       <div class="gallery">
-        <!-- example:
-        <figure class="polaroid" data-cat="lanterns">
-          <div class="photo"><img src="/making/photos/moon-lantern.jpg" alt="A round paper lantern glowing on a porch" loading="lazy"></div>
-          <figcaption>moon lantern<small>paper + willow, 2025</small></figcaption>
+        <figure class="polaroid tape" data-cat="lanterns">
+          <div class="photo"><img src="/making/photos/octopus-lantern.jpg" width="1000" height="1000" alt="A glowing paper lantern with a cut-out octopus among curling leaves, on a dark staircase"></div>
+          <figcaption>octopus lantern<small>2025</small></figcaption>
         </figure>
-        -->
+        <figure class="polaroid" data-cat="woodworking">
+          <div class="photo"><img src="/making/photos/wooden-bowl.jpg" width="1000" height="1000" alt="A round wooden bowl with swirling grain and a natural dark hollow in its side"></div>
+          <figcaption>wooden bowl<small>2025</small></figcaption>
+        </figure>
+        <figure class="polaroid tape" data-cat="blacksmithing">
+          <div class="photo"><img src="/making/photos/blacksmithing-tools.jpg" width="1000" height="1000" alt="Hand-forged tongs, punches, chisels and spoons laid out around a hammer, with Kate Gage written in chalk"></div>
+          <figcaption>a table of tools<small>2026</small></figcaption>
+        </figure>
+        <figure class="polaroid" data-cat="felting">
+          <div class="photo"><img src="/making/photos/felted-book-cover.jpg" width="1000" height="757" alt="The book What If We Get It Right? by Ayana Elizabeth Johnson next to a small felted version of its cover"></div>
+          <figcaption>felted book cover<small>What If We Get It Right?, 2024</small></figcaption>
+        </figure>
+        <figure class="polaroid tape" data-cat="woodworking">
+          <div class="photo"><img src="/making/photos/hot-tub-sign.jpg" width="1000" height="1000" alt="A bubbly wood and bright orange sign reading 18 Waves Hot Tub Spa"></div>
+          <figcaption>hot tub sign</figcaption>
+        </figure>
+        <figure class="polaroid" data-cat="papercuts">
+          <div class="photo"><img src="/making/photos/poking-the-squid.jpg" width="1000" height="1000" alt="An intricate cut-out of two spotted squid, titled Poking the Squid, held up against a cloudy sky"></div>
+          <figcaption>Poking the Squid<small>2026</small></figcaption>
+        </figure>
       </div>
     </section>
   </main>
