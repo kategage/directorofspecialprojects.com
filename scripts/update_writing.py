@@ -10,6 +10,7 @@ import re
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
+from datetime import date
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
@@ -27,24 +28,39 @@ def fetch(url):
         return ET.fromstring(r.read())
 
 
-def posts():
-    out = []
+def listed(page):
+    """Posts already on the page, keyed by link."""
+    labels = {key: label for key, label, _ in FEEDS}
+    rows = re.findall(
+        r'<li><time datetime="([^"]+)">[^<]*</time><a href="([^"]+)">(.*?)</a><span class="src (\w+)">', page)
+    return {html.unescape(link): {"key": key, "label": labels[key], "title": html.unescape(title),
+                                  "link": html.unescape(link), "date": date.fromisoformat(day)}
+            for day, link, title, key in rows}
+
+
+def posts(page):
+    # Start from what's listed, so nothing disappears when a feed is blocked
+    # or when an old post drops off the end of a feed.
+    out, worked = listed(page), 0
     for key, label, url in FEEDS:
         try:
             root = fetch(url)
-        except Exception as e:  # keep going if one feed is down
-            print(f"warning: {label} feed failed: {e}", file=sys.stderr)
-            return None  # don't wipe the list because of a transient error
+        except Exception as e:
+            print(f"::warning::{label} feed failed ({e}); keeping its listed posts")
+            continue
+        worked += 1
         for item in root.findall("./channel/item"):
             link = re.sub(r"\?source=.*$", "", (item.findtext("link") or "").strip())
-            out.append({
+            out[link] = {
                 "key": key,
                 "label": label,
                 "title": (item.findtext("title") or "").strip(),
                 "link": link,
-                "date": parsedate_to_datetime(item.findtext("pubDate")),
-            })
-    return sorted(out, key=lambda p: p["date"], reverse=True)
+                "date": parsedate_to_datetime(item.findtext("pubDate")).date(),
+            }
+    if not worked:
+        sys.exit("every feed failed; leaving index.html alone")
+    return sorted(out.values(), key=lambda p: p["date"], reverse=True)
 
 
 def render(items):
@@ -59,10 +75,8 @@ def render(items):
 
 
 def main():
-    items = posts()
-    if not items:
-        sys.exit("no posts fetched; leaving index.html alone")
     page = INDEX.read_text()
+    items = posts(page)
     new = re.sub(re.escape(START) + r".*?" + re.escape(END), lambda _: render(items), page, flags=re.S)
     if new != page:
         INDEX.write_text(new)
