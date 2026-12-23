@@ -32,11 +32,7 @@
     <section class="section" style="padding-top:60px">
       <div class="section-head">
         <svg class="doodle big c-red"><use href="/img/doodles.svg#lantern"/></svg>
-        <div>
-          <h2>things I make</h2>
-          <!-- EDIT -->
-          <p>the stuff I do with my hands when I'm not at a keyboard</p>
-        </div>
+        <h2>things I make</h2>
       </div>
 
       <div class="chips" role="group" aria-label="Show">
@@ -79,6 +75,9 @@
     // Filter the gallery by craft. Also works from links like /making/#felting.
     const chips = document.querySelectorAll('.chip');
     const items = document.querySelectorAll('.gallery figure');
+    // Only offer a filter once there's a photo to show for it.
+    chips.forEach(c => c.hidden = !items.length ||
+      (c.dataset.filter !== 'all' && ![...items].some(f => f.dataset.cat === c.dataset.filter)));
     function show(cat) {
       if (![...chips].some(c => c.dataset.filter === cat)) cat = 'all';
       chips.forEach(c => c.setAttribute('aria-pressed', c.dataset.filter === cat));

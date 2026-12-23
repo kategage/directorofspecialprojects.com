@@ -5,7 +5,7 @@ Kate's personal site, served by GitHub Pages. Plain HTML and CSS, no build step.
 | File | What it is |
 |---|---|
 | `index.html` | Front page: hello, side projects, writing |
-| `making/index.html` | Gallery of things I make (empty and unlinked until there are photos) |
+| `making/index.html` | Gallery of things I make (filters appear as photos are added) |
 | `making/photos/` | Photos for the gallery |
 | `css/site.css` | All the styles (paper, ink, tape, sticky notes) |
 | `img/doodles.svg` | Placeholder doodles; swap for scans of your own drawings |
