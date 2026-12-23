@@ -129,6 +129,14 @@ a:hover { color: var(--red); }
 }
 .logo small { display: block; font-size: 17px; font-weight: 500; color: var(--ink-soft); }
 
+/* easter egg, see js/easter-egg.js (the padding makes it easier to tap) */
+.appointer { display: inline-block; padding: 6px 0 6px 6px; margin: -6px 0 -6px -6px; user-select: none; }
+.appointer.found { color: var(--red); font-weight: 700; animation: pop .35s ease-out; }
+@keyframes pop {
+  0% { transform: scale(.7) rotate(-6deg); }
+  60% { transform: scale(1.2) rotate(3deg); }
+}
+
 .site-header nav { display: flex; flex-wrap: wrap; gap: 6px 22px; }
 .site-header nav a {
   font-family: var(--hand);
